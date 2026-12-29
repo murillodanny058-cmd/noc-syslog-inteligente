@@ -57,4 +57,10 @@ Las capturas están en `docs/evidencias/`. Numeración: C + número + fase + tem
 | `resultados_pruebas_v1.md` | v1.0.0 | 31 pruebas automáticas |
 | Bitácora | v1.0.0 | [09_bitacora_marcha_blanca.md](09_bitacora_marcha_blanca.md) |
 
+## Después de la marcha blanca — v1.1.0
+
+| Evidencia | Versión | Qué demuestra |
+| --- | --- | --- |
+| [`resultados_pruebas_v11.md`](evidencias/resultados_pruebas_v11.md) | v1.1.0 | 15 pruebas automáticas: equipo apagado, recuperación, mantenimiento, cable USB, ping y notificaciones por canal |
+
 <!-- FIN ÍNDICE -->
