@@ -303,12 +303,12 @@ def main():
     salida.write_text("\n".join(lineas) + "\n", encoding="utf-8")
     print(f"Informe: {salida}")
     engine.dispose()
-    BASE_PRUEBAS.unlink(missing_ok=True)
+    try:
+        BASE_PRUEBAS.unlink(missing_ok=True)
+    except PermissionError:
+        pass  # en Windows los hilos de la consola pueden tenerla abierta: se borra en la próxima prueba
     return total_ok == len(RESULTADOS)
-       try:
-           BASE_PRUEBAS.unlink(missing_ok=True)
-       except PermissionError:
-           pass  # en Windows los hilos de la consola pueden tenerla abierta: se borra en la próxima prueba
+
 
 if __name__ == "__main__":
     sys.exit(0 if main() else 1)
